@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2: Advanced Dashboard Layout</title>
+    <link rel="stylesheet" href="task2.css">
+</head>
+<body>
+
+    <!-- Main Grid Grid Grid Wrapper -->
+    <div class="dashboard-grid-container">
+        
+        <!-- Application Navigation Sidebar -->
+        <nav class="dash-sidebar">
+            <div class="dash-logo">NexusEngine</div>
+            <ul class="dash-nav-links">
+                <li><a href="#" class="active">Overview</a></li>
+                <li><a href="#">Analytics</a></li>
+                <li><a href="#">Deployments</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+        </nav>
+
+        <!-- Top Utility Global Bar -->
+        <header class="dash-top-bar">
+            <div class="search-wrapper">
+                <input type="search" placeholder="Search system nodes..." class="search-input">
+            </div>
+            <div class="user-profile-zone">
+                <span class="user-status-indicator"></span>
+                <span class="user-name">Developer Node</span>
+            </div>
+        </header>
+
+        <!-- Multi-Card Dashboard Environment -->
+        <main class="dash-main-view">
+            
+            <!-- Metric Row via Flexbox -->
+            <section class="metrics-strip">
+                <div class="metric-card">
+                    <h4>Active Requests</h4>
+                    <p class="metric-value">42.1k</p>
+                    <span class="metric-trend up">+12.4%</span>
+                </div>
+                <div class="metric-card">
+                    <h4>CPU Cluster Load</h4>
+                    <p class="metric-value">18%</p>
+                    <span class="metric-trend stability">Optimal</span>
+                </div>
+                <div class="metric-card">
+                    <h4>Memory Footprint</h4>
+                    <p class="metric-value">4.2 GB</p>
+                    <span class="metric-trend down">-2.1%</span>
+                </div>
+            </section>
+
+            <!-- Composite Complex Grid Content Block -->
+            <section class="visualization-workspace">
+                <div class="workspace-card primary-graph">
+                    <h3>Performance Infrastructure Matrices</h3>
+                    <div class="placeholder-graphic-wireframe">
+                        <!-- Simulated Graphic Representation -->
+                        <div class="bar-node" style="height: 60%"></div>
+                        <div class="bar-node" style="height: 85%"></div>
+                        <div class="bar-node" style="height: 40%"></div>
+                        <div class="bar-node" style="height: 95%"></div>
+                    </div>
+                </div>
+                
+                <div class="workspace-card secondary-feed">
+                    <h3>Recent System Traces</h3>
+                    <ul class="trace-feed-list">
+                        <li>Node-01: Deployment Successful</li>
+                        <li>Node-04: Automated Cron Triggered</li>
+                        <li>Node-02: CDN Cache Invalidated</li>
+                    </ul>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+</html>
